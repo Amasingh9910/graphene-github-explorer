@@ -8,8 +8,8 @@ I chose **Exercise 3 (GitHub Repo Explorer)** because I wanted to work on someth
 
 ## Live Demo
 
-- **Frontend:** _(add Vercel link after deploy)_
-- **Backend:** _(add Render link after deploy)_
+- **Frontend:** https://graphene-github-explorer.vercel.app
+- **Backend:** https://graphene-github-explorer.onrender.com
 
 ---
 
